@@ -13,7 +13,7 @@ An example set-up for this guide is used to illustrate the ideas. The demonstrat
 * IP address for **A**: `192.168.1.2`
 * IP address for **B**: `192.168.1.3`
 
-Install MCPTAM on both **A** and **B** and follow the instructions in the [[Quick-Start_Guide]] to create the files:
+Install MCPTAM on both **A** and **B** and follow the instructions in the [Quick-Start Guide](Quick-Start-Guide) to create the files:
 <pre>
 mcptam/calibrations/camera1.yaml
 mcptam/calibrations/camera2.yaml
