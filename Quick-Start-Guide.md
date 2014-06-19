@@ -128,9 +128,9 @@ $ roslaunch mcptam camera_calibrator_usb.launch camera_name:=camera1 device:=/de
 </pre>
 This will launch the calibrator using the camera at location `/dev/video0` with the camera name `camera1`.
 
-This `camera_calibrator` node will look for images on the topic `/<camera_name>/image_raw` and will attempt to save the calibrated parameters at the end with a call to the ROS service server at `/<camera_name>/set_camera_info`. Note that the default image topic is always `image_raw` for any of the programs in the `mcptam` package, so the above `&ltparam&gt` tag was not necessary, it is there just as an example.
+This `camera_calibrator` node will look for images on the topic `/<camera_name>/image_raw` and will attempt to save the calibrated parameters at the end with a call to the ROS service server at `/<camera_name>/set_camera_info`. Note that the default image topic is always `image_raw` for any of the programs in the `mcptam` package, so the above `&lt;param&gt;` tag was not necessary, it is there just as an example.
 
-The intrinsic parameters of the cameras are stored in corresponding @calibrations/<camera_name>.yaml@ files.
+The intrinsic parameters of the cameras are stored in corresponding `calibrations/<camera_name>.yaml` files.
 
 When running @camera_calibrator@, you need to point the camera at a checkerboard (of any size/shape) and when the checkerboard is detected, press [Spacebar] to save the image. Collect 10-20 images from different viewpoints and then hit the Optimize button. When you are satisfied with how low the reprojection error has become or it has stopped changing, press the @Save@ button to save the calibration to the yaml file. 
 
