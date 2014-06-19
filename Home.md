@@ -50,10 +50,10 @@ If there is not sufficient FOV overlap to fully initialize the system in this wa
 
 ### Authors
 
-*Adam Harmat* from the [Aerospace Mechatronics Lab [AML]](http://robotairshipfacility.mcgill.ca) at [McGill University](http://www.mcgill.ca)
+**Adam Harmat** from the [Aerospace Mechatronics Lab [AML]](http://robotairshipfacility.mcgill.ca) at [McGill University](http://www.mcgill.ca)
 [LinkedIn Profile](http://www.linkedin.com/in/adamharmat)
 
-*Michael Tribou* from the [Waterloo Autonomous Vehicle Laboratory [WAVELab]](http://wavelab.uwaterloo.ca) at the [University of Waterloo](http://www.uwaterloo.ca)
+**Michael Tribou** from the [Waterloo Autonomous Vehicle Laboratory [WAVELab]](http://wavelab.uwaterloo.ca) at the [University of Waterloo](http://www.uwaterloo.ca)
 [LinkedIn Profile](http://www.linkedin.com/in/michaeltribou)
 [WAVELab Profile](http://wavelab.uwaterloo.ca/?q=node/187)
 [Multicamera Cluster SLAM Research](http://wavelab.uwaterloo.ca/?q=multicamera)
@@ -63,19 +63,19 @@ If there is not sufficient FOV overlap to fully initialize the system in this wa
 
 ### Related Publications
 
-[1] A Harmat, I Sharf, and M Trentini. Parallel tracking and mapping with multiple cameras on an unmanned aerial vehicle. In _Proceedings of the International Conference on Intelligent Robotics and Applications_, volume 1, pages 421-432, 2012. ("pdf":http://link.springer.com/chapter/10.1007/978-3-642-33509-9_42) ([[bib_harmat_2012_ptammcuav|bib]]).
+[1] A Harmat, I Sharf, and M Trentini. Parallel tracking and mapping with multiple cameras on an unmanned aerial vehicle. In _Proceedings of the International Conference on Intelligent Robotics and Applications_, volume 1, pages 421-432, 2012. ([pdf](http://link.springer.com/chapter/10.1007/978-3-642-33509-9_42)) ([[bib_harmat_2012_ptammcuav|bib]]).
 
-[2] M J Tribou. _Relative pose estimation using non-overlapping multicamera clusters_. PhD thesis, University of Waterloo, 2014. ("pdf":http://hdl.handle.net/10012/8141) ([[bib_tribou_2014_rpeunmc|bib]])
-
-&nbsp;
-
-h2. Videos
-
-"Videos of MCPTAM running on video streams from a Quadrotor UAV":http://www.youtube.com/playlist?list=PLTiOdWPWjN1wpDWDnFCpcifjB-F3u8gn7
+[2] M J Tribou. _Relative pose estimation using non-overlapping multicamera clusters_. PhD thesis, University of Waterloo, 2014. ([pdf](http://hdl.handle.net/10012/8141)) ([[bib_tribou_2014_rpeunmc|bib]])
 
 &nbsp;
 
-h2. License
+### Videos
+
+[Videos of MCPTAM running on video streams from a Quadrotor UAV](http://www.youtube.com/playlist?list=PLTiOdWPWjN1wpDWDnFCpcifjB-F3u8gn7)
+
+&nbsp;
+
+### License
 
 Multi-Camera Parallel Tracking and Mapping (MCPTAM) is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
