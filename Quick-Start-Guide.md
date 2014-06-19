@@ -25,9 +25,9 @@ If you would like to use the Kinect camera:
 
 Since MCPTAM is an extension of PTAM, we use the same image, math, and GUI libraries, namely libCVD, TooN, and GVars3. Installing libCVD, TooN and GVars3 the same process as for PTAM. The installation order matters and must follow:
 
-# TooN
-# libCVD 
-# GVars3
+1. TooN
+2. libCVD 
+3. GVars3
 
 
 **1.1 Install TooN**
