@@ -103,9 +103,9 @@ $ mkdir ~/catkin_ws/mcptam/calibrations/
 </pre>
 
 An example launch file `launch/camera_calibrator_usb.launch` is given below:
-<pre>
-<launch>
 
+```xml
+<launch>
 <!-- Camera Node -->
 <node name="$(arg camera_name)" pkg="uvc_camera" type="uvc_camera_node" output="screen" ns="$(arg camera_name)">
   <param name="device" type="string" value="$(arg device)" />
@@ -119,9 +119,8 @@ An example launch file `launch/camera_calibrator_usb.launch` is given below:
   <param name="image_topic" type="string" value="image_raw" />
   <param name="info_topic" type="string" value="camera_info"/> 
 </node>
-
 </launch>
-</pre>
+```
 
 This launch file needs to be run with the name of the camera as the command-line parameter.
 <pre>
