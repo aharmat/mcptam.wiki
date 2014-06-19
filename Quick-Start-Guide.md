@@ -1,5 +1,3 @@
-## Quick-Start Guide
-
 _Created 26 July, 2013 -- Adam Harmat_  
 _Updated 2 April, 2014 -- Michael Tribou_
 
