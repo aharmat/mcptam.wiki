@@ -50,13 +50,13 @@ If there is not sufficient FOV overlap to fully initialize the system in this wa
 
 ### Authors
 
-**Adam Harmat** from the [Aerospace Mechatronics Lab [AML]](http://robotairshipfacility.mcgill.ca) at [McGill University](http://www.mcgill.ca)
+**Adam Harmat** from the [Aerospace Mechatronics Lab [AML]](http://robotairshipfacility.mcgill.ca) at [McGill University](http://www.mcgill.ca)  
 [LinkedIn Profile](http://www.linkedin.com/in/adamharmat)
 
-**Michael Tribou** from the [Waterloo Autonomous Vehicle Laboratory [WAVELab]](http://wavelab.uwaterloo.ca) at the [University of Waterloo](http://www.uwaterloo.ca)
-[LinkedIn Profile](http://www.linkedin.com/in/michaeltribou)
-[WAVELab Profile](http://wavelab.uwaterloo.ca/?q=node/187)
-[Multicamera Cluster SLAM Research](http://wavelab.uwaterloo.ca/?q=multicamera)
+**Michael Tribou** from the [Waterloo Autonomous Vehicle Laboratory [WAVELab]](http://wavelab.uwaterloo.ca) at the [University of Waterloo](http://www.uwaterloo.ca)  
+[LinkedIn Profile](http://www.linkedin.com/in/michaeltribou)  
+[WAVELab Profile](http://wavelab.uwaterloo.ca/?q=node/187)  
+[Multicamera Cluster SLAM Research](http://wavelab.uwaterloo.ca/?q=multicamera)  
 [YouTube Channel](http://www.youtube.com/michaeltribou)
 
 &nbsp;
