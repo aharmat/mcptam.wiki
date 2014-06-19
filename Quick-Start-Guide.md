@@ -10,7 +10,7 @@ A list of required ROS packages is given below:
 $ sudo apt-get install ros-hydro-image-transport ros-hydro-image-transport-plugins ros-hydro-pcl-ros ros-hydro-libg2o
 </pre>
 
-If you would like to use USB cameras that run using the @uvc_camera@ node:
+If you would like to use USB cameras that run using the `uvc_camera` node:
 <pre>
 $ sudo apt-get install ros-hydro-uvc-camera
 </pre>
