@@ -14,24 +14,13 @@ MCPTAM is released under the "GNU General Public License, version 3":http://crea
 
 Source can be exported from the GitHub repository using:
 <pre>
-$ svn export https://ncfrn.mcgill.ca:8181/scm/svn/mcptam/tags/REL-0.1.1 mcptam
+$ git clone https://github.com/aharmat/mcptam.git
+$ git checkout REL-0.1.1
 </pre>
 
-h3. Previous Stable Releases
+**Latest Development Source Code**
 
-* 0.1.0 (2014-04-02)
- 
- * "mcptam-0.1.0.tar.gz":/redmine/attachments/download/24 @(md5: 5a6e893a1827077aaf11a81eea2b631e)@ 
- * "mcptam-0.1.0.zip":/redmine/attachments/download/25 @(md5: 6b99a1982442edf5f423069d46f4dbba)@
-
-Source can be exported from the SVN repository using:
-<pre>
-$ svn export https://ncfrn.mcgill.ca:8181/scm/svn/mcptam/tags/REL-0.1.0 mcptam
-</pre>
-
-h3. Latest Development Source Code
-
-Can be checked out of the SVN repository at https://ncfrn.mcgill.ca:8181/scm/svn/mcptam/
+Can be checked out of the GitHub repository at https://github.com/aharmat/mcptam.git
 
 &nbsp;
 
