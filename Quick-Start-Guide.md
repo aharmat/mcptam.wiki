@@ -1,6 +1,6 @@
 ## Quick-Start Guide
 
-_Created 26 July, 2013 -- Adam Harmat_
+_Created 26 July, 2013 -- Adam Harmat_  
 _Updated 2 April, 2014 -- Michael Tribou_
 
 MCPTAM was originally developed on Ubuntu 10.04 LTS with ROS Diamondback, but has since switched to Ubuntu 12.04 LTS with ROS Hydro. It might work with other versions of Ubuntu and ROS but this has not been tested, so it is recommended that 12.04 LTS and Hydro be used. The following instructions assume you have these two requirements met.
