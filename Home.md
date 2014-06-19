@@ -26,7 +26,7 @@ Can be checked out of the GitHub repository at https://github.com/aharmat/mcptam
 
 ### Getting-Started Guide
 
-To get started, visit the [Quick-Start Guide](QuickStartGuide).
+To get started, visit the [Quick-Start Guide](Quick-Start-Guide).
 
 It is possible to run MCPTAM in a Client-Server configuration where the client tracks the real-time pose of the cluster with respect to the map which is generated on the server. See this [Client/ServerGuide](ClientServerGuide).
 
