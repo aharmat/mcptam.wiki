@@ -2,7 +2,7 @@
 
 MCPTAM is a set of [ROS](http://www.ros.org) nodes for running **Real-time 3D Visual Simultaneous Localization and Mapping (SLAM) using Multi-Camera Clusters**. It includes tools for calibrating both the intrinsic and extrinsic parameters of the individual cameras within the rigid camera rig.
 
-MCPTAM is released under the "GNU General Public License, version 3":http://creativecommons.org/licenses/GPL/3.0/.
+MCPTAM is released under the "GNU General Public License, version 3": http://creativecommons.org/licenses/GPL/3.0/.
 
 &nbsp;
 
@@ -24,7 +24,7 @@ Can be checked out of the GitHub repository at https://github.com/aharmat/mcptam
 
 &nbsp;
 
-h2. Getting-Started Guide
+### Getting-Started Guide
 
 To get started, visit the [[Quick-Start Guide]].
 
@@ -32,9 +32,9 @@ It is possible to run MCPTAM in a Client-Server configuration where the client t
 
 &nbsp;
 
-h2. Overview
+### Overview
 
-MCPTAM is an extension of the "Parallel Tracking and Mapping [PTAM]":http://www.robots.ox.ac.uk/~gk/PTAM/ software from "Isis Innovation Limited":http://www.isis-innovation.com/. It is a collaborative project within the "NSERC Canadian Field Robotics Network [NCFRN]":http://ncfrn.cim.mcgill.ca/.
+MCPTAM is an extension of the [Parallel Tracking and Mapping [PTAM]](http://www.robots.ox.ac.uk/~gk/PTAM/) software from "Isis Innovation Limited":http://www.isis-innovation.com/. It is a collaborative project within the "NSERC Canadian Field Robotics Network [NCFRN]":http://ncfrn.cim.mcgill.ca/.
 
 The MCPTAM system is a modified version of the PTAM software for use with multiple heterogeneous wide-angle field-of-view (FOV) lens central cameras rigidly connected together into a cluster. The software solves the 3D Simultaneous Localization and Mapping (SLAM) problem in real-time using only the images from the set of component cameras through a relative motion trajectory. The algorithm has been completely integrated into the "Robot Operating System [ROS]":http://www.ros.org development environment.
 
