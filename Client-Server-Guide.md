@@ -26,7 +26,7 @@ using the `camera_calibrator` and `pose_calibrator` nodes on one of the machines
 
 ###  Start `mcptam_server` on Machine A
 
-The `@roscore` will reside on **A**. In one terminal, set the `ROS_MASTER_URI` environment variable and start `roscore`:
+The `roscore` will reside on **A**. In one terminal, set the `ROS_MASTER_URI` environment variable and start `roscore`:
 <pre>
 $ export ROS_MASTER_URI=http://192.168.1.2:11311
 $ roscore
