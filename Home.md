@@ -34,13 +34,13 @@ It is possible to run MCPTAM in a Client-Server configuration where the client t
 
 ### Overview
 
-MCPTAM is an extension of the [Parallel Tracking and Mapping [PTAM]](http://www.robots.ox.ac.uk/~gk/PTAM/) software from "Isis Innovation Limited":http://www.isis-innovation.com/. It is a collaborative project within the "NSERC Canadian Field Robotics Network [NCFRN]":http://ncfrn.cim.mcgill.ca/.
+MCPTAM is an extension of the [Parallel Tracking and Mapping [PTAM]](http://www.robots.ox.ac.uk/~gk/PTAM/) software from [Isis Innovation Limited](http://www.isis-innovation.com). It is a collaborative project within the [NSERC Canadian Field Robotics Network [NCFRN]](http://ncfrn.cim.mcgill.ca).
 
-The MCPTAM system is a modified version of the PTAM software for use with multiple heterogeneous wide-angle field-of-view (FOV) lens central cameras rigidly connected together into a cluster. The software solves the 3D Simultaneous Localization and Mapping (SLAM) problem in real-time using only the images from the set of component cameras through a relative motion trajectory. The algorithm has been completely integrated into the "Robot Operating System [ROS]":http://www.ros.org development environment.
+The MCPTAM system is a modified version of the PTAM software for use with multiple heterogeneous wide-angle field-of-view (FOV) lens central cameras rigidly connected together into a cluster. The software solves the 3D Simultaneous Localization and Mapping (SLAM) problem in real-time using only the images from the set of component cameras through a relative motion trajectory. The algorithm has been completely integrated into the [Robot Operating System [ROS]](http://www.ros.org) development environment.
 
-The camera model of PTAM is replaced by a "Taylor omnidirectional camera model":https://sites.google.com/site/scarabotix/ocamcalib-toolbox capable of representing devices with FOV greater than 180 degrees. To accommodate for the large radial distortions in these types of cameras, MCPTAM modifies the point feature patch-warping and matching process to search on the image-space epipolar arcs.
+The camera model of PTAM is replaced by a [Taylor omnidirectional camera model](https://sites.google.com/site/scarabotix/ocamcalib-toolbox) capable of representing devices with FOV greater than 180 degrees. To accommodate for the large radial distortions in these types of cameras, MCPTAM modifies the point feature patch-warping and matching process to search on the image-space epipolar arcs.
 
-The PTAM Bundle Adjustment (BA) back-end has been completely replaced by an optimization algorithm using the flexible "g2o":http://openslam.org/g2o.html framework. The rigid cluster configuration for the component cameras is represented as a collection of Keyframes (KF) with known position and orientation with respect to a base Multi-Keyframe (MKF), which itself has a position and orientation in the world frame which must be estimated. In this parameterization, the KFs correspond to the individual camera coordinate frames and the MKFs correspond to the poses of the camera cluster through its motion trajectory within the unknown environment.
+The PTAM Bundle Adjustment (BA) back-end has been completely replaced by an optimization algorithm using the flexible [g2o](:http://openslam.org/g2o.html) framework. The rigid cluster configuration for the component cameras is represented as a collection of Keyframes (KF) with known position and orientation with respect to a base Multi-Keyframe (MKF), which itself has a position and orientation in the world frame which must be estimated. In this parameterization, the KFs correspond to the individual camera coordinate frames and the MKFs correspond to the poses of the camera cluster through its motion trajectory within the unknown environment.
 
 Unlike the PTAM algorithm, the MCPTAM system is capable of recovering the correct global scale of the motion and structure by taking advantage of FOV overlap if it exists between the component cameras. When a point feature is observed in two cameras at the same point in time, the depth of that feature can be accurately triangulated using the known calibration between the cameras. Along these lines, the image-based map initialization phase of PTAM is replaced by constructing an initial map of point features observed and triangulated within the intersection of the overlapping FOV of the cluster cameras at the first time step. 
 
@@ -48,20 +48,20 @@ If there is not sufficient FOV overlap to fully initialize the system in this wa
 
 &nbsp;
 
-h2. Authors
+### Authors
 
-*Adam Harmat* from the "Aerospace Mechatronics Lab [AML]":http://robotairshipfacility.mcgill.ca at "McGill University":http://www.mcgill.ca
-"LinkedIn Profile":http://www.linkedin.com/in/adamharmat
+*Adam Harmat* from the [Aerospace Mechatronics Lab [AML]](http://robotairshipfacility.mcgill.ca) at [McGill University](http://www.mcgill.ca)
+[LinkedIn Profile](http://www.linkedin.com/in/adamharmat)
 
-*Michael Tribou* from the "Waterloo Autonomous Vehicle Laboratory [WAVELab]":http://wavelab.uwaterloo.ca at the "University of Waterloo":http://www.uwaterloo.ca
-"LinkedIn Profile":http://www.linkedin.com/in/michaeltribou
-"WAVELab Profile":http://wavelab.uwaterloo.ca/?q=node/187
-"Multicamera Cluster SLAM Research":http://wavelab.uwaterloo.ca/?q=multicamera
-"YouTube Channel":http://www.youtube.com/michaeltribou
+*Michael Tribou* from the [Waterloo Autonomous Vehicle Laboratory [WAVELab]](http://wavelab.uwaterloo.ca) at the [University of Waterloo](http://www.uwaterloo.ca)
+[LinkedIn Profile](http://www.linkedin.com/in/michaeltribou)
+[WAVELab Profile](http://wavelab.uwaterloo.ca/?q=node/187)
+[Multicamera Cluster SLAM Research](http://wavelab.uwaterloo.ca/?q=multicamera)
+[YouTube Channel](http://www.youtube.com/michaeltribou)
 
 &nbsp;
 
-h2. Related Publications
+### Related Publications
 
 [1] A Harmat, I Sharf, and M Trentini. Parallel tracking and mapping with multiple cameras on an unmanned aerial vehicle. In _Proceedings of the International Conference on Intelligent Robotics and Applications_, volume 1, pages 421-432, 2012. ("pdf":http://link.springer.com/chapter/10.1007/978-3-642-33509-9_42) ([[bib_harmat_2012_ptammcuav|bib]]).
 
