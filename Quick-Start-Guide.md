@@ -126,9 +126,9 @@ This launch file needs to be run with the name of the camera as the command-line
 <pre>
 $ roslaunch mcptam camera_calibrator_usb.launch camera_name:=camera1 device:=/dev/video0
 </pre>
-This will launch the calibrator using the camera at location `dev/video0` with the camera name `camera1`.
+This will launch the calibrator using the camera at location `/dev/video0` with the camera name `camera1`.
 
-This @camera_calibrator@ node will look for images on the topic @/<camera_name>/image_raw@ and will attempt to save the calibrated parameters at the end with a call to the ROS service server at @/<camera_name>/set_camera_info@. Note that the default image topic is always @image_raw@ for any of the programs in the @mcptam@ package, so the above @<param>@ tag was not necessary, it is there just as an example.
+This `camera_calibrator` node will look for images on the topic `/<camera_name>/image_raw` and will attempt to save the calibrated parameters at the end with a call to the ROS service server at `/<camera_name>/set_camera_info`. Note that the default image topic is always `image_raw` for any of the programs in the `mcptam` package, so the above `&ltparam&gt` tag was not necessary, it is there just as an example.
 
 The intrinsic parameters of the cameras are stored in corresponding @calibrations/<camera_name>.yaml@ files.
 
