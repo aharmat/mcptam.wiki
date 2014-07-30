@@ -35,7 +35,8 @@ It is possible to run MCPTAM in a Client-Server configuration where the client t
 ### Overview
 
 [![ScreenShot](http://img.youtube.com/vi/dPpf6H8TPjQ/0.jpg)](http://youtu.be/dPpf6H8TPjQ)
-Click the link above to watch the video!
+
+Click the image above to watch the video!
 
 MCPTAM is an extension of the [Parallel Tracking and Mapping [PTAM]](http://www.robots.ox.ac.uk/~gk/PTAM/) software from [Isis Innovation Limited](http://www.isis-innovation.com). It is a collaborative project within the [NSERC Canadian Field Robotics Network [NCFRN]](http://ncfrn.cim.mcgill.ca).
 
