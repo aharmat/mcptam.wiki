@@ -68,7 +68,7 @@ If there is not sufficient FOV overlap to fully initialize the system in this wa
 ### Related Publications
 
 [1] A Harmat, M Trentini, and I Sharf. Multi-Camera Tracking and Mapping for Unmanned Aerial Vehicles in Unstructured Environments. In _Journal of Intelligent and Robotic Systems_, August 2014. ([pdf](http://link.springer.com/article/10.1007/s10846-014-0085-y)) ([bib]
-(bib_harmat_2014_ptammcuav)).
+(bib_harmat_2014)).
 
 [2] M J Tribou. _Relative pose estimation using non-overlapping multicamera clusters_. PhD thesis, University of Waterloo, 2014. ([pdf](http://hdl.handle.net/10012/8141)) ([bib](bib_tribou_2014_rpeunmc))
 
