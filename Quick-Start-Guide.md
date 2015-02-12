@@ -1,5 +1,6 @@
 _Created 26 July, 2013 -- Adam Harmat_  
 _Updated 2 April, 2014 -- Michael Tribou_
+_Updated 12 February, 2015 -- Adam Harmat_
 
 MCPTAM was originally developed on Ubuntu 10.04 LTS with ROS Diamondback, but has since switched to Ubuntu 12.04 LTS with ROS Hydro. It might work with other versions of Ubuntu and ROS but this has not been tested, so it is recommended that 12.04 LTS and Hydro be used. The following instructions assume you have these two requirements met.
 
@@ -131,6 +132,8 @@ This `camera_calibrator` node will look for images on the topic `/<camera_name>/
 The intrinsic parameters of the cameras are stored in corresponding `calibrations/<camera_name>.yaml` files.
 
 When running `camera_calibrator`, you need to point the camera at a checkerboard (of any size/shape) and when the checkerboard is detected, press [Spacebar] to save the image. Collect 10-20 images from different viewpoints and then hit the Optimize button. When you are satisfied with how low the reprojection error has become or it has stopped changing, press the `Save` button to save the calibration to the yaml file. 
+
+If you are using a camera with a very wide field of view, the checkerboard finding might not work well near the edges of the image, since it is looking for checkerboard corners that are 90 degrees from one another, an assumption that might be very wrong with extreme fisheye lenses. In this case, collect a few images with the checkerboard near the center, Optimize, then Save. Next, press the 'Use Existing' button to enable the use of the existing calibration in helping find checkerboard corners. You should be able to detect the checkerboard much closer to the edge of the image. Optimize, then Save again, and exit the program. Note that toggling 'Use Existing' will erase any captured images.
 
 Run the `camera_calibrator` node for each of the cameras in your cluster. Make sure that each has a unique `<camera_name>`, which will identify it in the rest of the MCPTAM system.
 
