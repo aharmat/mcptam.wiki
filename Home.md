@@ -10,17 +10,17 @@ MCPTAM is released under the "GNU General Public License, version 3": http://cre
 
 **Latest Stable Release**
 
-* 0.1.1 (2014-04-10)
+* 0.1.2 (2015-02-12)
 
 Source can be exported from the GitHub repository using:
 <pre>
 $ git clone https://github.com/aharmat/mcptam.git
-$ git checkout REL-0.1.1
+$ git checkout REL-0.1.2
 </pre>
 
 **Latest Development Source Code**
 
-Can be checked out of the GitHub repository at https://github.com/aharmat/mcptam.git
+Can be checked out of the GitHub repository at https://github.com/aharmat/mcptam.git. However, it is recommended to use the latest release, since the master branch is actively used for development and may be unstable at any given time.
 
 &nbsp;
 
