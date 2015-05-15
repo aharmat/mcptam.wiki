@@ -2,7 +2,7 @@
 
 MCPTAM is a set of [ROS](http://www.ros.org) nodes for running **Real-time 3D Visual Simultaneous Localization and Mapping (SLAM) using Multi-Camera Clusters**. It includes tools for calibrating both the intrinsic and extrinsic parameters of the individual cameras within the rigid camera rig.
 
-MCPTAM is released under the "GNU General Public License, version 3": http://creativecommons.org/licenses/GPL/3.0/.
+MCPTAM is released under the [GNU General Public License, version 3](http://www.gnu.org/licenses/gpl.html).
 
 &nbsp;
 
@@ -87,4 +87,3 @@ Multi-Camera Parallel Tracking and Mapping (MCPTAM) is free software: you can re
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License along with this program.  If not, see http://www.gnu.org/licenses/.
-
