@@ -18,9 +18,43 @@ If you would like to use the Kinect camera:
 <pre>
 </pre>
 
-&nbsp;
-
 ### 1. Prerequisites Installation
+You can install all prerequisites by running the following script as root.
+
+    #!/bin/bash
+    cd ~
+    mkdir mcptam_deps
+    cd mcptam_deps
+    
+    #TooN
+    wget http://www.edwardrosten.com/cvd/TooN-2.2.tar.gz
+    tar vxf TooN-2.2.tar.gz
+    cd Toon-2.2
+    ./configure
+    make
+    make install
+    cd ..
+    
+    #libcvd
+    wget http://www.edwardrosten.com/cvd/libcvd-20150407.tar.gz
+    tar vxf libcvd-20150407.tar.gz
+    cd libcvd-20150407
+    export CXXFLAGS=-D_REENTRANT
+    ./configure --without-ffmpeg
+    make
+    make install
+    cd ..
+    
+    #gvars3
+    wget http://www.edwardrosten.com/cvd/gvars-3.0.tar.gz
+    tar vxf gvars-3.0.tar.gz
+    cd gvars-3.0
+    ./configure --disable-widgets
+    make
+    make install
+    cd ../../
+    
+    rm -rf mcptam_deps
 
 Since MCPTAM is an extension of PTAM, we use the same image, math, and GUI libraries, namely libCVD, TooN, and GVars3. Installing libCVD, TooN and GVars3 the same process as for PTAM. The installation order matters and must follow:
 
