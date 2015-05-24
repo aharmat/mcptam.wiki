@@ -29,7 +29,7 @@ You can install all prerequisites by running the following script as root. Alter
     #TooN
     wget http://www.edwardrosten.com/cvd/TooN-2.2.tar.gz
     tar vxf TooN-2.2.tar.gz
-    cd Toon-2.2
+    cd TooN-2.2
     ./configure
     make
     make install
