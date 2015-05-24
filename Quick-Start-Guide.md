@@ -19,7 +19,7 @@ If you would like to use the Kinect camera:
 </pre>
 
 ### 1. Prerequisites Installation
-You can install all prerequisites by running the following script as root.
+You can install all prerequisites by running the following script as root. Alternatively you can install manually by going through sections 1.1 to 1.3.
 
     #!/bin/bash
     cd ~
